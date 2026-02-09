@@ -3,9 +3,10 @@ There are two Timers in the application, one for the player and one for refreshi
 
 ### Timer for Player
 Is located in the Mmultitool library and is responsible for the exact timing of the MIDI events to be played. Since this timer runs at a high frequency, it places a certain burden on the system resources. As a compromise, the interval is set to 3 milliseconds instead of the maximum possible interval of 1 millisecond.   
-The timer tick serves two time bases, one for the TrackPlayer and the other for the SequencePlayer.
+The timer tick serves two time bases, one for the TrackPlayer and the other for the PatternPlayer.
 
-![MMT Player Timer](https://github.com/user-attachments/assets/6a844167-eb7b-44c7-b760-ccb14fac8625)  
+<img width="472" height="396" alt="MMT Player Timer" src="https://github.com/user-attachments/assets/17b50c3e-fe72-40a6-b880-c0ee7e1181ac" />  
+
 Please note that MIDI output from the library is handled using RaiseEvent. This separates the library from the application. The application only needs to handle the library's events and isn't tied to a specific MIDI IO.
 
 ---
