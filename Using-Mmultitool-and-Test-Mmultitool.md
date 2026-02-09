@@ -22,3 +22,4 @@ The mode can be changed using the "V" button. The settings of the current mode c
 
 If "Drum View" is checked, the instrument names of the GM drum patch are displayed instead of the note names.
 
+
